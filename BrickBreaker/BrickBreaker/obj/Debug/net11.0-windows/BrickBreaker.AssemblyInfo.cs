@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BrickBreaker")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+926b64db0e633b48f864084a00f11e4e8c4f7512")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fb129040e1249ddb17d5f7a557b6fa7147c820d3")]
 [assembly: System.Reflection.AssemblyProductAttribute("BrickBreaker")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BrickBreaker")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

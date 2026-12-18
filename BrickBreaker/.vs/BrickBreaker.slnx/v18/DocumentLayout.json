@@ -7,12 +7,8 @@
       "RelativeMoniker": "D:0:0:{77CFC62C-6FA8-053E-F321-F87D6748BD96}|BrickBreaker\\BrickBreaker.csproj|solutionrelative:brickbreaker\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{77CFC62C-6FA8-053E-F321-F87D6748BD96}|BrickBreaker\\BrickBreaker.csproj|c:\\users\\dever\\desktop\\informatik\\m320_oop\\2.jahr\\brick-breaker\\brickbreaker\\brickbreaker\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{77CFC62C-6FA8-053E-F321-F87D6748BD96}|BrickBreaker\\BrickBreaker.csproj|solutionrelative:brickbreaker\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EFB910F1-1D42-4EBD-81B7-E4D4FE8DE236}|BrickBreaker\\BrickBreaker.csproj|C:\\Users\\dever\\Desktop\\Informatik\\M320_OOP\\2.Jahr\\brick-breaker\\BrickBreaker\\brickbreaker\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{EFB910F1-1D42-4EBD-81B7-E4D4FE8DE236}|BrickBreaker\\BrickBreaker.csproj|solutionrelative:brickbreaker\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{77CFC62C-6FA8-053E-F321-F87D6748BD96}|BrickBreaker\\BrickBreaker.csproj|c:\\users\\dever\\desktop\\informatik\\m320_oop\\2.jahr\\brick-breaker\\brickbreaker\\brickbreaker\\paddle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77CFC62C-6FA8-053E-F321-F87D6748BD96}|BrickBreaker\\BrickBreaker.csproj|solutionrelative:brickbreaker\\paddle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -40,35 +36,24 @@
               "RelativeDocumentMoniker": "BrickBreaker\\Form1.cs",
               "ToolTip": "C:\\Users\\dever\\Desktop\\Informatik\\M320_OOP\\2.Jahr\\brick-breaker\\BrickBreaker\\BrickBreaker\\Form1.cs",
               "RelativeToolTip": "BrickBreaker\\Form1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAgwBgAAAB0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T09:58:02.13Z",
+              "WhenOpened": "2026-12-16T10:28:19.597Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Form1.cs [Entwurf]",
-              "DocumentMoniker": "C:\\Users\\dever\\Desktop\\Informatik\\M320_OOP\\2.Jahr\\brick-breaker\\BrickBreaker\\BrickBreaker\\Form1.cs",
-              "RelativeDocumentMoniker": "BrickBreaker\\Form1.cs",
-              "ToolTip": "C:\\Users\\dever\\Desktop\\Informatik\\M320_OOP\\2.Jahr\\brick-breaker\\BrickBreaker\\BrickBreaker\\Form1.cs [Entwurf]",
-              "RelativeToolTip": "BrickBreaker\\Form1.cs [Entwurf]",
+              "Title": "Paddle.cs",
+              "DocumentMoniker": "C:\\Users\\dever\\Desktop\\Informatik\\M320_OOP\\2.Jahr\\brick-breaker\\BrickBreaker\\BrickBreaker\\Paddle.cs",
+              "RelativeDocumentMoniker": "BrickBreaker\\Paddle.cs",
+              "ToolTip": "C:\\Users\\dever\\Desktop\\Informatik\\M320_OOP\\2.Jahr\\brick-breaker\\BrickBreaker\\BrickBreaker\\Paddle.cs",
+              "RelativeToolTip": "BrickBreaker\\Paddle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T09:57:58.111Z",
-              "EditorCaption": " [Entwurf]",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Form1.cs [Entwurf]",
-              "DocumentMoniker": "C:\\Users\\dever\\Desktop\\Informatik\\M320_OOP\\2.Jahr\\brick-breaker\\BrickBreaker\\BrickBreaker\\Form1.cs",
-              "RelativeDocumentMoniker": "BrickBreaker\\Form1.cs",
-              "ToolTip": "C:\\Users\\dever\\Desktop\\Informatik\\M320_OOP\\2.Jahr\\brick-breaker\\BrickBreaker\\BrickBreaker\\Form1.cs [Entwurf]",
-              "RelativeToolTip": "BrickBreaker\\Form1.cs [Entwurf]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T09:39:35.825Z",
+              "WhenOpened": "2026-12-16T10:10:16.148Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]
